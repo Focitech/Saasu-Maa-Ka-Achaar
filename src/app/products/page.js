@@ -623,7 +623,15 @@ export default function ProductsPage() {
             <Link href="/shipping">Shipping Policy</Link>
           </div>
           <p className="store-footer-copy">
-            © 2026 Saasu Maa&apos;s Food — Handcrafted in Bareilly, UP. All Rights Reserved.
+            © 2026 Saasu Maa&apos;s Food — Handcrafted in Bareilly, UP. All Rights Reserved. • Developed by{' '}
+            <a
+              href="https://focitech.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: 'var(--gold-light)', fontWeight: 600, textDecoration: 'underline' }}
+            >
+              Focitech
+            </a>
           </p>
         </div>
       </footer>

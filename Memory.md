@@ -241,7 +241,7 @@
   - Styling approach: Vanilla CSS (`globals.css` design tokens, no Tailwind)
   - Sharp corners: `--radius-sm`, `--radius-md`, `--radius-lg` set to `0`, and UI `border-radius` values set to `0` globally across cards, buttons, inputs, modals, pills, and badges
   - Preserved `border-radius: 50%` only on `.auth-spinner` (loader ring) and circular brand logo emblems (`logo.jpg`)
-  - Compact footer: full-width container (`padding: 0 28px` desktop, `20px` tablet, `14px` mobile), tighter vertical padding/gaps/typography (`0.78rem`), wider contact column (`1.35fr`), inline delivery city list, and removed duplicate policy row from `.footer-bottom`
+  - Compact footer: full-width container (`padding: 0 28px` desktop, `20px` tablet, `14px` mobile), tighter vertical padding/gaps/typography (`0.78rem`), wider contact column (`1.35fr`), inline delivery city list, removed duplicate policy row from `.footer-bottom`, and added `Developed by Focitech` link (`https://focitech.in`) on home and store footers
 - Config / env: None
 - Known issues / TODO: None
-- Last changed: 2026-12-29 — compacted footer layout, spacing, and typography
+- Last changed: 2026-12-29 — added Developed by Focitech link to home and store footers

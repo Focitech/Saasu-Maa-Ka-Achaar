@@ -1269,7 +1269,15 @@ export default function Home() {
           </div>
 
           <div className="footer-bottom">
-            © 2026 Saasu Maa&apos;s Food — Bareilly, UP. All Rights Reserved. Maa ke haath ka swaad 💗
+            © 2026 Saasu Maa&apos;s Food — Bareilly, UP. All Rights Reserved. Maa ke haath ka swaad 💗 • Developed by{' '}
+            <a
+              href="https://focitech.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: 'var(--gold-light)', fontWeight: 600, textDecoration: 'underline' }}
+            >
+              Focitech
+            </a>
           </div>
         </div>
       </footer>
