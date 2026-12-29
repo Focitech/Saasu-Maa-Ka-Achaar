@@ -11,7 +11,7 @@ const DEFAULT_PRODUCTS = [
     image_url: '/images/products/mango.png',
     tagline: 'Desi Ramkela mangoes in wood-pressed mustard oil',
     description: 'Desi Ramkela mangoes marinated in pure wood-pressed mustard oil with roasted fenugreek and fennel.',
-    rates: { '250g': 85, '500g': 150, '1kg': 290 },
+    rates: { '200g': 85, '400g': 150, '800g': 290 },
     in_stock: true,
   },
   {
@@ -22,7 +22,7 @@ const DEFAULT_PRODUCTS = [
     image_url: '/images/brand-poster.png',
     tagline: 'Tender baby raw jackfruit marinated with rich Awadhi spices',
     description: 'Tender baby raw jackfruit marinated with rich Awadhi spices and pure mustard oil.',
-    rates: { '250g': 95, '500g': 185, '1kg': 360 },
+    rates: { '200g': 95, '400g': 185, '800g': 360 },
     in_stock: true,
   },
   {
@@ -33,7 +33,7 @@ const DEFAULT_PRODUCTS = [
     image_url: '/images/products/lahsun.png',
     tagline: 'Whole desi garlic cloves steeped in mustard oil',
     description: 'Peeled whole garlic cloves infused in cold-pressed mustard oil and roasted cumin.',
-    rates: { '250g': 75, '500g': 140, '1kg': 270 },
+    rates: { '200g': 75, '400g': 140, '800g': 270 },
     in_stock: true,
   },
   {
@@ -44,7 +44,7 @@ const DEFAULT_PRODUCTS = [
     image_url: '/images/products/lal-mirch.png',
     tagline: 'Traditional Banarasi stuffed red chillies',
     description: 'Sun-dried thick red chillies hand-stuffed with roasted amchur, saunf, and mustard oil.',
-    rates: { '250g': 90, '500g': 170, '1kg': 330 },
+    rates: { '200g': 90, '400g': 170, '800g': 330 },
     in_stock: true,
   },
   {
@@ -55,7 +55,7 @@ const DEFAULT_PRODUCTS = [
     image_url: '/images/products/hari-mirch.png',
     tagline: 'Pungent green chillies with crushed rai',
     description: 'Spicy green chillies marinated with lemon juice, turmeric, and freshly ground mustard.',
-    rates: { '250g': 70, '500g': 130, '1kg': 250 },
+    rates: { '200g': 70, '400g': 130, '800g': 250 },
     in_stock: true,
   },
   {
@@ -66,7 +66,7 @@ const DEFAULT_PRODUCTS = [
     image_url: '/images/products/karonda.png',
     tagline: 'Rare wild natal plum with fiery green chillies',
     description: 'Tart, tangy wild karonda berries split and pickled with green chillies and methi dana.',
-    rates: { '250g': 75, '500g': 140, '1kg': 270 },
+    rates: { '200g': 75, '400g': 140, '800g': 270 },
     in_stock: true,
   },
   {
@@ -77,7 +77,7 @@ const DEFAULT_PRODUCTS = [
     image_url: '/images/products/lemon-jar.png',
     tagline: 'Oil-free aged tangy digestive lemon pickle',
     description: 'Aged thin-skinned juicy lemons preserved with rock salt, hing, and carom seeds. Zero oil.',
-    rates: { '250g': 60, '500g': 110, '1kg': 200 },
+    rates: { '200g': 60, '400g': 110, '800g': 200 },
     in_stock: true,
   },
   {
@@ -88,7 +88,7 @@ const DEFAULT_PRODUCTS = [
     image_url: '/images/products/lemon.png',
     tagline: 'Sun-matured sweet and sour lemons with jaggery',
     description: 'Sun-matured sweet and sour lemons with black pepper and jaggery.',
-    rates: { '250g': 105, '500g': 205, '1kg': 400 },
+    rates: { '200g': 105, '400g': 205, '800g': 400 },
     in_stock: true,
   },
 ];
@@ -125,7 +125,7 @@ export async function GET() {
       image_url: p.image_url,
       tagline: p.tagline,
       description: p.description,
-      rates: p.rates || { '250g': Number(p.price) || 85, '500g': (Number(p.price) || 85) * 1.8, '1kg': (Number(p.price) || 85) * 3.4 },
+      rates: p.rates || { '200g': Number(p.price) || 85, '400g': (Number(p.price) || 85) * 1.8, '800g': (Number(p.price) || 85) * 3.4 },
       price: p.price,
       in_stock: p.in_stock !== false,
     }));
@@ -180,7 +180,7 @@ export async function PATCH(request) {
       if (image_url) updates.image_url = image_url;
       if (in_stock !== undefined) updates.in_stock = in_stock;
       if (rates) {
-        updates.price = rates['500g'] || rates['250g'] || 100;
+        updates.price = rates['400g'] || rates['200g'] || 100;
         updates.rates = rates;
       }
 
@@ -223,8 +223,8 @@ export async function POST(request) {
       image_url: image_url || '/images/brand-poster.png',
       tagline: tagline || '',
       description: description || '',
-      rates: rates || { '250g': 80, '500g': 150, '1kg': 280 },
-      price: rates ? (rates['500g'] || rates['250g']) : 150,
+      rates: rates || { '200g': 80, '400g': 150, '800g': 280 },
+      price: rates ? (rates['400g'] || rates['200g']) : 150,
       in_stock: true,
     };
 
@@ -241,7 +241,7 @@ export async function POST(request) {
         tagline: newProduct.tagline,
         description: newProduct.description,
         price: newProduct.price,
-        weight: '500g',
+        weight: '400g',
         rates: newProduct.rates,
         in_stock: true,
       });

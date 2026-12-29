@@ -28,7 +28,7 @@ export async function GET(request) {
           email: 'vikram@example.com',
           phone: '9876543210',
           address: 'Civil Lines, Bareilly, UP',
-          items: [{ name: 'Mango Pickle', weight: '500g', qty: 2, price: 150 }],
+          items: [{ name: 'Mango Pickle', weight: '400g', qty: 2, price: 150 }],
           total_amount: 300,
           status: 'pending',
           payment_status: 'unpaid',

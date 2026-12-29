@@ -141,7 +141,7 @@ export default function AdminProductsPage() {
       category: product.category,
       tagline: product.tagline || '',
       description: product.description || '',
-      rates: product.rates || { '250g': 85, '500g': 150, '1kg': 290 },
+      rates: product.rates || { '200g': 85, '400g': 150, '800g': 290 },
       image_url: product.image_url || '/images/brand-poster.png',
       in_stock: product.in_stock !== false,
     });
@@ -156,7 +156,7 @@ export default function AdminProductsPage() {
       category: 'Mango',
       tagline: '',
       description: '',
-      rates: { '250g': 80, '500g': 150, '1kg': 280 },
+      rates: { '200g': 80, '400g': 150, '800g': 280 },
       image_url: '/images/brand-poster.png',
       in_stock: true,
     });
@@ -214,7 +214,7 @@ export default function AdminProductsPage() {
             <div>
               <h2 className="admin-catalog-heading">Pickle Catalog & Pricing Rates</h2>
               <p className="admin-catalog-sub">
-                Edit product names, pricing for 250g / 500g / 1kg sizes, descriptions, and upload jar photos to Cloudinary.
+                Edit product names, pricing for 200g / 400g / 800g sizes, descriptions, and upload jar photos to Cloudinary.
               </p>
             </div>
             <button onClick={openAddNew} className="admin-add-product-btn">
@@ -260,13 +260,13 @@ export default function AdminProductsPage() {
                     {/* Rates Pills */}
                     <div className="admin-prod-rates-row">
                       <span className="admin-rate-pill">
-                        <strong>250g:</strong> ₹{prod.rates?.['250g'] || 80}
+                        <strong>200g:</strong> ₹{prod.rates?.['200g'] || 80}
                       </span>
                       <span className="admin-rate-pill highlight">
-                        <strong>500g:</strong> ₹{prod.rates?.['500g'] || 150}
+                        <strong>400g:</strong> ₹{prod.rates?.['400g'] || 150}
                       </span>
                       <span className="admin-rate-pill">
-                        <strong>1kg:</strong> ₹{prod.rates?.['1kg'] || 280}
+                        <strong>800g:</strong> ₹{prod.rates?.['800g'] || 280}
                       </span>
                     </div>
 
@@ -397,23 +397,23 @@ export default function AdminProductsPage() {
                 </div>
               </div>
 
-              {/* Dynamic Prices for 250g, 500g, 1kg */}
+              {/* Dynamic Prices for 200g, 400g, 800g */}
               <div className="admin-pricing-fieldset">
                 <label className="admin-field-label">Official Rates (₹ INR)</label>
                 <div className="admin-pricing-inputs-grid">
                   <div className="admin-price-input-box">
-                    <span className="price-size-label">250g Jar</span>
+                    <span className="price-size-label">200g Jar</span>
                     <div className="price-field-wrap">
                       <span className="currency-prefix">₹</span>
                       <input
                         type="number"
                         min="1"
                         required
-                        value={editingProduct.rates?.['250g'] || ''}
+                        value={editingProduct.rates?.['200g'] || ''}
                         onChange={(e) =>
                           setEditingProduct({
                             ...editingProduct,
-                            rates: { ...editingProduct.rates, '250g': Number(e.target.value) },
+                            rates: { ...editingProduct.rates, '200g': Number(e.target.value) },
                           })
                         }
                         className="admin-input price-input"
@@ -422,18 +422,18 @@ export default function AdminProductsPage() {
                   </div>
 
                   <div className="admin-price-input-box">
-                    <span className="price-size-label">500g Jar</span>
+                    <span className="price-size-label">400g Jar</span>
                     <div className="price-field-wrap">
                       <span className="currency-prefix">₹</span>
                       <input
                         type="number"
                         min="1"
                         required
-                        value={editingProduct.rates?.['500g'] || ''}
+                        value={editingProduct.rates?.['400g'] || ''}
                         onChange={(e) =>
                           setEditingProduct({
                             ...editingProduct,
-                            rates: { ...editingProduct.rates, '500g': Number(e.target.value) },
+                            rates: { ...editingProduct.rates, '400g': Number(e.target.value) },
                           })
                         }
                         className="admin-input price-input"
@@ -442,18 +442,18 @@ export default function AdminProductsPage() {
                   </div>
 
                   <div className="admin-price-input-box">
-                    <span className="price-size-label">1kg Jar</span>
+                    <span className="price-size-label">800g Jar</span>
                     <div className="price-field-wrap">
                       <span className="currency-prefix">₹</span>
                       <input
                         type="number"
                         min="1"
                         required
-                        value={editingProduct.rates?.['1kg'] || ''}
+                        value={editingProduct.rates?.['800g'] || ''}
                         onChange={(e) =>
                           setEditingProduct({
                             ...editingProduct,
-                            rates: { ...editingProduct.rates, '1kg': Number(e.target.value) },
+                            rates: { ...editingProduct.rates, '800g': Number(e.target.value) },
                           })
                         }
                         className="admin-input price-input"

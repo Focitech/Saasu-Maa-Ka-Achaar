@@ -32,7 +32,7 @@ export default function TermsPage() {
         <ul className="legal-list">
           <li><strong>Pure Ingredients:</strong> Prepared in authentic wood-pressed mustard oil (कच्ची घानी सरसों का तेल), whole sun-dried spices, and zero synthetic preservatives or artificial food coloring.</li>
           <li><strong>Handcrafted Batches:</strong> Because our pickles are handcrafted in seasonal batches, slight natural variations in oil color, spice consistency, and texture may occur between seasons and batches. Such natural variations are characteristic of authentic homemade foods.</li>
-          <li><strong>Packaging Sizes:</strong> Standard weights offered include <strong>250g</strong>, <strong>500g</strong>, and <strong>1kg</strong> food-grade sealed jars.</li>
+          <li><strong>Packaging Sizes:</strong> Standard weights offered include <strong>200g</strong>, <strong>400g</strong>, and <strong>800g</strong> food-grade sealed jars.</li>
         </ul>
       </section>
 

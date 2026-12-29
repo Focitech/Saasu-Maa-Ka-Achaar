@@ -12,7 +12,7 @@ const INITIAL_PRODUCTS = [
     category: 'Mango',
     image: '/images/products/mango.png',
     desc: 'Desi Ramkela mangoes marinated in pure wood-pressed mustard oil with roasted fenugreek and fennel.',
-    rates: { '250g': 85, '500g': 150, '1kg': 290 },
+    rates: { '200g': 85, '400g': 150, '800g': 290 },
     badge: 'Bestseller'
   },
   {
@@ -22,7 +22,7 @@ const INITIAL_PRODUCTS = [
     category: 'Special',
     image: '/images/brand-poster.png',
     desc: 'Tender baby raw jackfruit marinated with rich Awadhi spices and pure mustard oil.',
-    rates: { '250g': 95, '500g': 185, '1kg': 360 },
+    rates: { '200g': 95, '400g': 185, '800g': 360 },
     badge: 'Heritage'
   },
   {
@@ -32,7 +32,7 @@ const INITIAL_PRODUCTS = [
     category: 'Special',
     image: '/images/products/karonda.png',
     desc: 'Seasonal wild cranberries with green chillies creating an irresistible sour-spicy explosion.',
-    rates: { '250g': 95, '500g': 185, '1kg': 360 },
+    rates: { '200g': 95, '400g': 185, '800g': 360 },
     badge: 'Seasonal'
   },
   {
@@ -42,7 +42,7 @@ const INITIAL_PRODUCTS = [
     category: 'Spicy',
     image: '/images/products/hari-mirch.png',
     desc: 'Farm-fresh slit green chillies packed with coarse mustard seeds and tangy amchur.',
-    rates: { '250g': 95, '500g': 185, '1kg': 360 },
+    rates: { '200g': 95, '400g': 185, '800g': 360 },
     badge: 'Hot & Zesty'
   },
   {
@@ -52,7 +52,7 @@ const INITIAL_PRODUCTS = [
     category: 'Spicy',
     image: '/images/products/lal-mirch.png',
     desc: 'Authentic Banarasi thick stuffed red chillies seasoned with whole roasted spices.',
-    rates: { '250g': 95, '500g': 185, '1kg': 360 },
+    rates: { '200g': 95, '400g': 185, '800g': 360 },
     badge: 'Banarasi Special'
   },
   {
@@ -62,7 +62,7 @@ const INITIAL_PRODUCTS = [
     category: 'Mango',
     image: '/images/products/mango.png',
     desc: 'Traditional sun-cooked sweet & tangy mango chunda infused with desi jaggery and cardamom.',
-    rates: { '250g': 85, '500g': 150, '1kg': 290 },
+    rates: { '200g': 85, '400g': 150, '800g': 290 },
     badge: 'Sweet & Tangy'
   },
   {
@@ -72,7 +72,7 @@ const INITIAL_PRODUCTS = [
     category: 'Spicy',
     image: '/images/products/lahsun.png',
     desc: 'Whole peeled desi garlic cloves sautéed and pickled in crushed red chilli and mustard gravy.',
-    rates: { '250g': 120, '500g': 235, '1kg': 460 },
+    rates: { '200g': 120, '400g': 235, '800g': 460 },
     badge: 'Immunity'
   },
   {
@@ -82,7 +82,7 @@ const INITIAL_PRODUCTS = [
     category: 'Classic',
     image: '/images/brand-poster.png',
     desc: 'Crunchy lotus stem (Bhein) pickled with seasonal carrots and cauliflower.',
-    rates: { '250g': 95, '500g': 185, '1kg': 360 },
+    rates: { '200g': 95, '400g': 185, '800g': 360 },
     badge: 'Crispy Mix'
   },
   {
@@ -92,7 +92,7 @@ const INITIAL_PRODUCTS = [
     category: 'Digestive',
     image: '/images/products/lemon-jar.png',
     desc: 'Aged thin-skin Kagzi lemons cured with rock salt and ajwain. 100% oil-free and digestive.',
-    rates: { '250g': 105, '500g': 205, '1kg': 400 },
+    rates: { '200g': 105, '400g': 205, '800g': 400 },
     badge: 'Oil-Free'
   },
   {
@@ -102,7 +102,7 @@ const INITIAL_PRODUCTS = [
     category: 'Digestive',
     image: '/images/products/lemon.png',
     desc: 'Sun-matured sweet and sour lemons with black pepper and jaggery.',
-    rates: { '250g': 105, '500g': 205, '1kg': 400 },
+    rates: { '200g': 105, '400g': 205, '800g': 400 },
     badge: 'Sun-Matured'
   }
 ];
@@ -384,9 +384,9 @@ export default function Home() {
                         "image": "https://saasumaasfood.site/images/products/mango.png",
                         "brand": { "@type": "Brand", "name": "Saasu Maa Ka Achaar" },
                         "offers": [
-                          { "@type": "Offer", "price": "85", "priceCurrency": "INR", "name": "250g" },
-                          { "@type": "Offer", "price": "150", "priceCurrency": "INR", "name": "500g" },
-                          { "@type": "Offer", "price": "290", "priceCurrency": "INR", "name": "1kg" }
+                          { "@type": "Offer", "price": "85", "priceCurrency": "INR", "name": "200g" },
+                          { "@type": "Offer", "price": "150", "priceCurrency": "INR", "name": "400g" },
+                          { "@type": "Offer", "price": "290", "priceCurrency": "INR", "name": "800g" }
                         ]
                       }
                     },
@@ -399,9 +399,9 @@ export default function Home() {
                         "image": "https://saasumaasfood.site/images/products/lahsun.png",
                         "brand": { "@type": "Brand", "name": "Saasu Maa Ka Achaar" },
                         "offers": [
-                          { "@type": "Offer", "price": "120", "priceCurrency": "INR", "name": "250g" },
-                          { "@type": "Offer", "price": "235", "priceCurrency": "INR", "name": "500g" },
-                          { "@type": "Offer", "price": "460", "priceCurrency": "INR", "name": "1kg" }
+                          { "@type": "Offer", "price": "120", "priceCurrency": "INR", "name": "200g" },
+                          { "@type": "Offer", "price": "235", "priceCurrency": "INR", "name": "400g" },
+                          { "@type": "Offer", "price": "460", "priceCurrency": "INR", "name": "800g" }
                         ]
                       }
                     },
@@ -786,7 +786,7 @@ export default function Home() {
               <span className="section-subtag">Signature Collection</span>
               <h2 className="section-title">Our Handcrafted Achaar Varieties</h2>
               <p className="section-desc">
-                Choose your favorite authentic pickles in 250g, 500g, or 1kg jars.
+                Choose your favorite authentic pickles in 200g, 400g, or 800g jars.
               </p>
             </div>
 
@@ -804,7 +804,7 @@ export default function Home() {
 
             <div className="products-grid">
               {filteredProducts.map((p) => {
-                const currentWeight = selectedWeights[p.id] || '500g';
+                const currentWeight = selectedWeights[p.id] || '400g';
                 const currentPrice = p.rates[currentWeight];
 
                 return (
@@ -831,7 +831,7 @@ export default function Home() {
 
                     {/* Weight Selector */}
                     <div className="weight-selector">
-                      {['250g', '500g', '1kg'].map((w) => (
+                      {['200g', '400g', '800g'].map((w) => (
                         <button
                           key={w}
                           type="button"
@@ -897,9 +897,9 @@ export default function Home() {
                   <thead>
                     <tr>
                       <th>Pickle Variety</th>
-                      <th>250g</th>
-                      <th>500g</th>
-                      <th>1kg</th>
+                      <th>200g</th>
+                      <th>400g</th>
+                      <th>800g</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -909,9 +909,9 @@ export default function Home() {
                           <strong>{p.name}</strong>
                           <div style={{ fontSize: '0.78rem', color: '#9a6b1c' }}>{p.hindiName}</div>
                         </td>
-                        <td className="rate-badge">₹{p.rates['250g']}</td>
-                        <td className="rate-badge">₹{p.rates['500g']}</td>
-                        <td className="rate-badge">₹{p.rates['1kg']}</td>
+                        <td className="rate-badge">₹{p.rates['200g']}</td>
+                        <td className="rate-badge">₹{p.rates['400g']}</td>
+                        <td className="rate-badge">₹{p.rates['800g']}</td>
                       </tr>
                     ))}
                   </tbody>

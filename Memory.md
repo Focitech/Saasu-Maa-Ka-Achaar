@@ -18,7 +18,7 @@
   - User / Public: `getSupabaseClient()` using `NEXT_PUBLIC_SUPABASE_ANON_KEY` or `SUPABASE_ANON_KEY` (RLS enforced)
   - Admin / Server: `getSupabaseAdmin()` using `SUPABASE_SERVICE_ROLE_KEY` (Server-only, bypasses RLS)
 - Email Service: Resend (`resend` SDK) with sender `Saasu Maa's Food <otp@saasumaasfood.site>`
-- Frontend: Client & Server components with category filters, dynamic 250g/500g/1kg size selector, basket state, direct WhatsApp & Call ordering, passwordless OTP login/signup, customer account dashboard, admin management console
+- Frontend: Client & Server components with category filters, dynamic 200g/400g/800g size selector, basket state, direct WhatsApp & Call ordering, passwordless OTP login/signup, customer account dashboard, admin management console
 - Backend: Next.js Route Handlers (`/api/auth/*`, `/api/admin/*`, `/api/products`, `/api/orders`)
 - Contact & Booking: `8979319003` (Phone & WhatsApp)
 - Assets:
@@ -156,7 +156,7 @@
 
 ## Feature: Admin Product Catalog & Cloudinary Media
 - Status: done
-- Purpose: Admin dashboard to edit product descriptions, rates for 250g/500g/1kg, toggle stock status, and upload high-res jar photos to Cloudinary
+- Purpose: Admin dashboard to edit product descriptions, rates for 200g/400g/800g, toggle stock status, and upload high-res jar photos to Cloudinary
 - Files:
   - `src/app/admin/products/page.js` — interactive catalog grid, stock toggles, edit drawer modal, and photo uploader
   - `src/app/globals.css` — flexible product grid (`repeat(auto-fill, minmax(min(100%, 280px), 1fr))`), full-width mobile edit drawer modal, and stacked upload controls
@@ -166,7 +166,7 @@
   - `src/app/admin/page.js` — tab navigation and top bar link to `/admin/products`
 - Behavior / key decisions:
   - Responsive Catalog & Drawer: Grid adapts cleanly from desktop multi-columns down to single column on mobile screens <= 600px; slide-in edit modal expands to 100% viewport width with stacked upload preview, inputs, and touch-friendly action buttons.
-  - Dynamic Multi-Size Rates: Stores 250g, 500g, and 1kg rate mapping for all varieties in Supabase `products.rates` JSONB column.
+  - Dynamic Multi-Size Rates: Stores 200g, 400g, and 800g rate mapping for all varieties in Supabase `products.rates` JSONB column.
   - Quick Stock Toggle: Instant PATCH toggle for `in_stock` with optimistic UI update and toast feedback.
   - Cloudinary Image Delivery: Direct server-side upload stream to folder `saasumaa_products` with auto webp/jpg optimization; falls back to dev base64 preview when Cloudinary keys are unconfigured.
   - Idempotent Product Upsert: Product IDs generated from slugified names; updates use atomic `adminClient.from('products').update()` keyed by `id`.
@@ -175,7 +175,7 @@
   - `CLOUDINARY_API_KEY`: Cloudinary API key
   - `CLOUDINARY_API_SECRET`: Cloudinary API secret
 - Known issues / TODO: None
-- Last changed: 2026-09-22 — added mobile responsive grid, touch-friendly modal drawer, and stacked photo uploader
+- Last changed: 2026-12-29 — updated jar weight sizes from 250g/500g/1kg to 200g/400g/800g across catalog, API, admin, legal, and schema
 
 ## Feature: WhatsApp Checkout & Order Dispatch
 - Status: done

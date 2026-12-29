@@ -29,7 +29,7 @@ export default function PrivacyPage() {
           <li><strong>Contact Identifiers:</strong> Your full name, telephone / WhatsApp mobile number, and email address.</li>
           <li><strong>Delivery Address:</strong> Complete delivery address including street name, landmark, locality, city, state, and postal pincode.</li>
           <li><strong>Authentication Credentials:</strong> Secure, cryptographically hashed passwords (using salted <code>scrypt</code>) or temporary 6-digit email OTPs. Plaintext passwords are never visible or stored in our database.</li>
-          <li><strong>Order &amp; Transaction Details:</strong> Item selections, pickle jar sizes (250g, 500g, 1kg), total amounts, payment methods, transaction timestamps, and unique order reference IDs.</li>
+          <li><strong>Order &amp; Transaction Details:</strong> Item selections, pickle jar sizes (200g, 400g, 800g), total amounts, payment methods, transaction timestamps, and unique order reference IDs.</li>
           <li><strong>Technical Metadata:</strong> IP address, device browser type, and anonymous session cookies to keep your shopping basket active and prevent CSRF attacks.</li>
         </ul>
       </section>

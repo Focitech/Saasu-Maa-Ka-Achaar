@@ -6,9 +6,9 @@ Official web storefront and management platform for **Saasu Maa's Food** — han
 
 ## Features
 
-- **Dedicated Category-Wise Food Store (`/products`)**: Standalone store page with department filters (Homemade Achaar, Desi Papad, Chutneys, Hand-Ground Spices, Namkeen), sub-category chips, 250g/500g/1kg size selectors, and upcoming product pre-orders.
+- **Dedicated Category-Wise Food Store (`/products`)**: Standalone store page with department filters (Homemade Achaar, Desi Papad, Chutneys, Hand-Ground Spices, Namkeen), sub-category chips, 200g/400g/800g size selectors, and upcoming product pre-orders.
 - **Universal Site-Wide Back Navigation**: Intuitive, accessible Back Button component integrated across all secondary routes (`/products`, `/login`, `/signup`, `/account`, `/admin`, `/terms`, `/privacy`, `/refund`, `/shipping`) with automatic fallback routing.
-- **Interactive Product Catalog**: Dynamic size switcher across **250g**, **500g**, and **1kg** variants with real-time price calculations and local basket management.
+- **Interactive Product Catalog**: Dynamic size switcher across **200g**, **400g**, and **800g** variants with real-time price calculations and local basket management.
 - **Dual Authentication (Password & Email OTP)**: Secure login supporting both email OTP and strong password authentication (`crypto.scrypt` hashing with per-user salt and timing-safe verification), with automatic OTP identity verification for OTP-created accounts setting up their first password.
 - **Customer Account Portal**: Dedicated `/account` dashboard displaying member details, order shortcuts, and direct concierge links.
 - **Admin Management Console**: Dedicated `/admin` route with all-in-one Order Cards view (zero horizontal scrolling, all details, items list, order/payment status selectors, and WhatsApp button visible on one page), interactive Cards/Table view switcher, and idempotent payment audit trails.

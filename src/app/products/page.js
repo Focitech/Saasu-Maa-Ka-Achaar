@@ -23,7 +23,7 @@ const INITIAL_PRODUCTS = [
     category: 'Mango',
     image: '/images/products/mango.png',
     desc: 'Desi Ramkela mangoes marinated in pure wood-pressed mustard oil with roasted fenugreek and fennel.',
-    rates: { '250g': 85, '500g': 150, '1kg': 290 },
+    rates: { '200g': 85, '400g': 150, '800g': 290 },
     badge: 'Bestseller'
   },
   {
@@ -33,7 +33,7 @@ const INITIAL_PRODUCTS = [
     category: 'Special',
     image: '/images/brand-poster.png',
     desc: 'Tender baby raw jackfruit marinated with rich Awadhi spices and pure mustard oil.',
-    rates: { '250g': 95, '500g': 185, '1kg': 360 },
+    rates: { '200g': 95, '400g': 185, '800g': 360 },
     badge: 'Heritage'
   },
   {
@@ -43,7 +43,7 @@ const INITIAL_PRODUCTS = [
     category: 'Special',
     image: '/images/products/karonda.png',
     desc: 'Seasonal wild cranberries with green chillies creating an irresistible sour-spicy explosion.',
-    rates: { '250g': 95, '500g': 185, '1kg': 360 },
+    rates: { '200g': 95, '400g': 185, '800g': 360 },
     badge: 'Seasonal'
   },
   {
@@ -53,7 +53,7 @@ const INITIAL_PRODUCTS = [
     category: 'Spicy',
     image: '/images/products/hari-mirch.png',
     desc: 'Farm-fresh slit green chillies packed with coarse mustard seeds and tangy amchur.',
-    rates: { '250g': 95, '500g': 185, '1kg': 360 },
+    rates: { '200g': 95, '400g': 185, '800g': 360 },
     badge: 'Hot & Zesty'
   },
   {
@@ -63,7 +63,7 @@ const INITIAL_PRODUCTS = [
     category: 'Spicy',
     image: '/images/products/lal-mirch.png',
     desc: 'Authentic Banarasi thick stuffed red chillies seasoned with whole roasted spices.',
-    rates: { '250g': 95, '500g': 185, '1kg': 360 },
+    rates: { '200g': 95, '400g': 185, '800g': 360 },
     badge: 'Banarasi Special'
   },
   {
@@ -73,7 +73,7 @@ const INITIAL_PRODUCTS = [
     category: 'Mango',
     image: '/images/products/mango.png',
     desc: 'Traditional sun-cooked sweet & tangy mango chunda infused with desi jaggery and cardamom.',
-    rates: { '250g': 85, '500g': 150, '1kg': 290 },
+    rates: { '200g': 85, '400g': 150, '800g': 290 },
     badge: 'Sweet & Tangy'
   },
   {
@@ -83,7 +83,7 @@ const INITIAL_PRODUCTS = [
     category: 'Spicy',
     image: '/images/products/lahsun.png',
     desc: 'Whole peeled desi garlic cloves sautéed and pickled in crushed red chilli and mustard gravy.',
-    rates: { '250g': 120, '500g': 235, '1kg': 460 },
+    rates: { '200g': 120, '400g': 235, '800g': 460 },
     badge: 'Immunity'
   },
   {
@@ -93,7 +93,7 @@ const INITIAL_PRODUCTS = [
     category: 'Classic',
     image: '/images/brand-poster.png',
     desc: 'Crunchy lotus stem (Bhein) pickled with seasonal carrots and cauliflower.',
-    rates: { '250g': 95, '500g': 185, '1kg': 360 },
+    rates: { '200g': 95, '400g': 185, '800g': 360 },
     badge: 'Crispy Mix'
   },
   {
@@ -103,7 +103,7 @@ const INITIAL_PRODUCTS = [
     category: 'Digestive',
     image: '/images/products/lemon-jar.png',
     desc: 'Aged thin-skin Kagzi lemons cured with rock salt and ajwain. 100% oil-free and digestive.',
-    rates: { '250g': 105, '500g': 205, '1kg': 400 },
+    rates: { '200g': 105, '400g': 205, '800g': 400 },
     badge: 'Oil-Free'
   },
   {
@@ -113,7 +113,7 @@ const INITIAL_PRODUCTS = [
     category: 'Digestive',
     image: '/images/products/lemon.png',
     desc: 'Sun-aged whole lemons slowly caramelized in natural cane sugar syrup and black salt.',
-    rates: { '250g': 105, '500g': 205, '1kg': 400 },
+    rates: { '200g': 105, '400g': 205, '800g': 400 },
     badge: 'Classic Sweet'
   }
 ];
@@ -178,7 +178,7 @@ export default function ProductsPage() {
   };
 
   const addToCart = (product) => {
-    const size = selectedSizes[product.id] || '500g';
+    const size = selectedSizes[product.id] || '400g';
     const price = product.rates[size];
     const itemKey = `${product.id}-${size}`;
 
@@ -406,7 +406,7 @@ export default function ProductsPage() {
             {/* Products Grid */}
             <div className="store-products-grid">
               {filteredProducts.map((prod) => {
-                const currentSize = selectedSizes[prod.id] || '500g';
+                const currentSize = selectedSizes[prod.id] || '400g';
                 const currentPrice = prod.rates[currentSize];
 
                 return (
@@ -439,7 +439,7 @@ export default function ProductsPage() {
 
                       {/* Weight Selector */}
                       <div className="store-card-size-selector">
-                        {['250g', '500g', '1kg'].map((size) => (
+                        {['200g', '400g', '800g'].map((size) => (
                           <button
                             key={size}
                             onClick={() => handleSizeChange(prod.id, size)}

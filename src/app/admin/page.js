@@ -303,7 +303,7 @@ export default function AdminPage() {
               <div className="admin-orders-cards-list">
                 {orders.map((ord) => {
                   const itemsSummary = Array.isArray(ord.items)
-                    ? ord.items.map((it) => `${it.name} (${it.weight || '500g'}) × ${it.qty || 1}`).join(', ')
+                    ? ord.items.map((it) => `${it.name} (${it.weight || '400g'}) × ${it.qty || 1}`).join(', ')
                     : 'Achaar Order';
                   const waText = encodeURIComponent(
                     `Namaste ${ord.customer_name}, regarding your Saasu Maa Ka Achaar order ${ord.order_reference} (Total: ₹${ord.total_amount}). Items: ${itemsSummary}.`
@@ -373,7 +373,7 @@ export default function AdminPage() {
                             ord.items.map((it, i) => (
                               <div key={i} className="admin-card-item-pill">
                                 <span>{it.name}</span>
-                                <strong>({it.weight || '500g'})</strong>
+                                <strong>({it.weight || '400g'})</strong>
                                 <span>× {it.qty || 1}</span>
                                 {it.price && <span className="pill-price">— ₹{it.price * (it.qty || 1)}</span>}
                               </div>

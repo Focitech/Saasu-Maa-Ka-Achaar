@@ -184,13 +184,13 @@ create policy "Service role full access on payments"
 -- ==========================================================
 insert into public.products (id, name, hindi_name, category, tagline, description, price, weight, in_stock)
 values
-  ('aam-achaar', 'Aam Ka Achaar', 'आम का अचार', 'Mango', 'Desi Ramkela mangoes in wood-pressed mustard oil', 'Handcrafted with raw ramkela mangoes, cold-pressed mustard oil, and grandma’s secret spice blend.', 249.00, '500g', true),
-  ('meetha-aam', 'Meetha Aam Achaar', 'मीठा आम अचार', 'Mango', 'Sweet, tangy, sun-cooked traditional mango chunda', 'Slow-cooked in sunlight with jaggery, cardamom, and gentle Indian spices.', 279.00, '500g', true),
-  ('mix-achaar', 'Mix Achaar', 'मिक्स अचार', 'Classic', 'Crunchy seasonal vegetables in spicy brine', 'Crunchy carrots, raw mango, cauliflower, and green chillies pickled to perfection.', 239.00, '500g', true),
+  ('aam-achaar', 'Aam Ka Achaar', 'आम का अचार', 'Mango', 'Desi Ramkela mangoes in wood-pressed mustard oil', 'Handcrafted with raw ramkela mangoes, cold-pressed mustard oil, and grandma’s secret spice blend.', 249.00, '400g', true),
+  ('meetha-aam', 'Meetha Aam Achaar', 'मीठा आम अचार', 'Mango', 'Sweet, tangy, sun-cooked traditional mango chunda', 'Slow-cooked in sunlight with jaggery, cardamom, and gentle Indian spices.', 279.00, '400g', true),
+  ('mix-achaar', 'Mix Achaar', 'मिक्स अचार', 'Classic', 'Crunchy seasonal vegetables in spicy brine', 'Crunchy carrots, raw mango, cauliflower, and green chillies pickled to perfection.', 239.00, '400g', true),
   ('hari-mirch', 'Hari Mirch Achaar', 'हरी मिर्च अचार', 'Spicy', 'Zesty green chillies with crushed mustard and amchur', 'Stuffed and marinated pungent green chillies with roasted cumin and crushed rai.', 219.00, '400g', true),
-  ('nimbu-achaar', 'Nimbu Achaar', 'नींबू अचार', 'Digestive', 'Oil-free, aged tangy lemon pickle', 'Sun-matured thin-skinned juicy lemons infused with rock salt, hing, and ajwain.', 229.00, '500g', true),
+  ('nimbu-achaar', 'Nimbu Achaar', 'नींबू अचार', 'Digestive', 'Oil-free, aged tangy lemon pickle', 'Sun-matured thin-skinned juicy lemons infused with rock salt, hing, and ajwain.', 229.00, '400g', true),
   ('lahsun-achaar', 'Lahsun Achaar', 'लहसुन अचार', 'Spicy', 'Aromatic garlic cloves steeped in mustard sauce', 'Whole desi garlic cloves steeped in roasted spices and pure mustard oil.', 269.00, '400g', true),
-  ('kathal-achaar', 'Kathal Achaar', 'कटहल अचार', 'Special', 'Tender baby raw jackfruit marinated with rich spices', 'Meaty raw jackfruit pieces seasoned with traditional Uttar Pradesh pickling recipe.', 289.00, '500g', true),
+  ('kathal-achaar', 'Kathal Achaar', 'कटहल अचार', 'Special', 'Tender baby raw jackfruit marinated with rich spices', 'Meaty raw jackfruit pieces seasoned with traditional Uttar Pradesh pickling recipe.', 289.00, '400g', true),
   ('karonda-achaar', 'Karonda Achaar', 'करोंदा अचार', 'Special', 'Rare wild natal plum with fiery green chillies', 'Crisp, sour tart berries balanced with turmeric, fenugreek, and split mustard seeds.', 259.00, '400g', true)
 on conflict (id) do update set
   price = excluded.price,

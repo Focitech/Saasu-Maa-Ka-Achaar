@@ -53,7 +53,7 @@ export default function ShippingPage() {
       <section className="legal-section">
         <h2>4. Shipping Charges &amp; Free Delivery Promotions</h2>
         <p>
-          Shipping rates are calculated fairly based on package weight (250g, 500g, 1kg jars) and delivery distance:
+          Shipping rates are calculated fairly based on package weight (200g, 400g, 800g jars) and delivery distance:
         </p>
         <ul className="legal-list">
           <li>Standard shipping rates are displayed transparently in your cart summary prior to final confirmation.</li>
