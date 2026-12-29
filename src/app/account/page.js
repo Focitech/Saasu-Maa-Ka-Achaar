@@ -133,7 +133,7 @@ export default function AccountPage() {
                   textAlign: 'center',
                   textDecoration: 'none',
                   padding: '14px',
-                  borderRadius: '12px',
+                  borderRadius: '0',
                   border: '1px solid #ffe699',
                   boxShadow: '0 4px 15px rgba(212, 175, 55, 0.35)',
                 }}

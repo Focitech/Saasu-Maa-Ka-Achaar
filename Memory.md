@@ -10,6 +10,7 @@
 - WhatsApp Checkout & Order Dispatch: `done`
 - Legal & Compliance Pages (Terms, Privacy, Refund, Shipping): `done`
 - Dedicated Food Store (/products) & Universal Back Navigation: `done`
+- UI / Styling (Sharp Corners): `done`
 
 
 ## Tech Stack & Specifications
@@ -231,3 +232,16 @@
 - Config / env: WhatsApp business phone `918979319003`
 - Known issues / TODO: None
 - Last changed: 2026-09-22 — published dedicated food store (/products) and universal BackButton across all pages
+
+## Feature: UI / Styling
+- Status: done
+- Purpose: Vanilla CSS design system and responsive layout across storefront, auth, legal, and admin pages
+- Files: `src/app/globals.css`, `src/app/page.module.css`, `src/app/account/page.js`
+- Behavior / key decisions:
+  - Styling approach: Vanilla CSS (`globals.css` design tokens, no Tailwind)
+  - Sharp corners: `--radius-sm`, `--radius-md`, `--radius-lg` set to `0`, and UI `border-radius` values set to `0` globally across cards, buttons, inputs, modals, pills, and badges
+  - Preserved `border-radius: 50%` only on `.auth-spinner` (loader ring) and circular brand logo emblems (`logo.jpg`)
+  - Compact footer: full-width container (`padding: 0 28px` desktop, `20px` tablet, `14px` mobile), tighter vertical padding/gaps/typography (`0.78rem`), wider contact column (`1.35fr`), inline delivery city list, and removed duplicate policy row from `.footer-bottom`
+- Config / env: None
+- Known issues / TODO: None
+- Last changed: 2026-12-29 — compacted footer layout, spacing, and typography

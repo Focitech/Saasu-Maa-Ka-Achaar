@@ -1257,27 +1257,19 @@ export default function Home() {
 
           {/* SEO: Delivery cities — crawlable by Google */}
           <div className="footer-cities">
-            <p style={{ fontSize: '0.78rem', color: '#a08080', textAlign: 'center', marginBottom: '6px', letterSpacing: '0.3px' }}>
-              🚚 Homemade Achar Delivery Available In:
-            </p>
-            <p style={{ fontSize: '0.75rem', color: '#8a6e6e', textAlign: 'center', lineHeight: '1.8' }}>
-              <strong>Bareilly</strong> • Pilibhit • Shahjahanpur • Rampur • Moradabad • Sambhal •
-              Lucknow • Kanpur • Agra • Varanasi • Prayagraj • Mathura • Aligarh •
-              Meerut • Ghaziabad • Noida • Gorakhpur • Jhansi • Firozabad • Etawah •
-              Bijnor • Amroha • Hapur • Delhi • Mumbai • Kolkata • Pan-India 🇮🇳
+            <p style={{ fontSize: '0.7rem', color: '#a08080', textAlign: 'center', marginBottom: '2px', letterSpacing: '0.2px' }}>
+              🚚 Delivery In:{' '}
+              <span style={{ color: '#8a6e6e' }}>
+                <strong>Bareilly</strong> • Pilibhit • Shahjahanpur • Rampur • Moradabad • Sambhal •
+                Lucknow • Kanpur • Agra • Varanasi • Prayagraj • Mathura • Aligarh •
+                Meerut • Ghaziabad • Noida • Gorakhpur • Jhansi • Firozabad • Etawah •
+                Bijnor • Amroha • Hapur • Delhi • Mumbai • Kolkata • Pan-India 🇮🇳
+              </span>
             </p>
           </div>
 
           <div className="footer-bottom">
-            <div style={{ marginBottom: '10px', display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '8px', fontSize: '0.8rem' }}>
-              <Link href="/terms" style={{ color: '#d1b8b8', textDecoration: 'none' }}>Terms &amp; Conditions</Link> •
-              <Link href="/privacy" style={{ color: '#d1b8b8', textDecoration: 'none' }}>Privacy Policy</Link> •
-              <Link href="/refund" style={{ color: '#d1b8b8', textDecoration: 'none' }}>Refund &amp; Cancellation</Link> •
-              <Link href="/shipping" style={{ color: '#d1b8b8', textDecoration: 'none' }}>Shipping Policy</Link>
-            </div>
-            <div>
-              © 2026 Saasu Maa&apos;s Food — Bareilly, UP. All Rights Reserved. Maa ke haath ka swaad 💗
-            </div>
+            © 2026 Saasu Maa&apos;s Food — Bareilly, UP. All Rights Reserved. Maa ke haath ka swaad 💗
           </div>
         </div>
       </footer>
